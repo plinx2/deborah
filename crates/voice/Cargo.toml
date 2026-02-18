@@ -1,0 +1,26 @@
+[package]
+name = "voice"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "visualize_features"
+path = "bin/visualize_features.rs"
+
+[[bin]]
+name = "build_templates"
+path = "bin/build_templates.rs"
+
+[[bin]]
+name = "compare_distance"
+path = "bin/compare_distance.rs"
+
+[[bin]]
+name = "inspect_templates"
+path = "bin/inspect_templates.rs"
+
+[dependencies]
+rustfft = "6.2.0"
+audio = { path = "../audio" }
+bytes = { path = "../bytes" }
+plotters = "0.3"
